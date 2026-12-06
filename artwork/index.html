@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cat-sitting screenshot artifact</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="phone-screen" aria-label="phone screenshot">
+    <section class="status-bar" aria-hidden="true">
+      <div class="clock" data-time></div>
+      <div class="status-icons">
+        <svg class="cell" viewBox="0 0 32 20" aria-hidden="true"><rect x="1" y="12" width="5" height="7" rx="1.2"/><rect x="9" y="8.5" width="5" height="10.5" rx="1.2"/><rect x="17" y="5" width="5" height="14" rx="1.2"/><rect x="25" y="1.5" width="5" height="17.5" rx="1.2"/></svg>
+        <span class="network">5G</span>
+        <svg class="wifi" viewBox="0 0 34 24" aria-hidden="true"><path d="M17 19.2 21.5 14.8a6.5 6.5 0 0 0-9 0Z"/><path d="M9 11a11.5 11.5 0 0 1 16 0" fill="none" stroke-width="3.2" stroke-linecap="round"/><path d="M5 7a17 17 0 0 1 24 0" fill="none" stroke-width="3.2" stroke-linecap="round"/></svg>
+        <svg class="battery" viewBox="0 0 54 25" aria-hidden="true"><rect class="shell" x="1.5" y="2.5" width="45" height="20" rx="6"/><rect class="charge" x="5" y="6" width="27" height="13" rx="3.5"/><path class="cap" d="M49.5 8.5v8c2.5-.7 4-2.1 4-4s-1.5-3.3-4-4Z"/></svg>
+      </div>
+    </section>
+
+    <header class="conversation-header">
+      <div class="back"><span class="chevron"></span><span class="unread">2</span></div>
+      <div class="person">
+        <div class="avatar" data-initials></div>
+        <div class="contact" data-contact></div>
+      </div>
+      <div class="actions">
+        <svg class="video-icon" viewBox="0 0 48 32" aria-hidden="true"><rect x="3" y="5" width="30" height="22" rx="6" fill="none" stroke-width="3"/><path d="M35 13.2 45 7v18l-10-6.2" fill="none" stroke-width="3" stroke-linejoin="round"/></svg>
+        <svg class="phone-icon" viewBox="0 0 36 36" aria-hidden="true"><path d="M7.5 4.7c1.1-1 2.8-.8 3.7.5l3 4.2c.8 1.1.6 2.6-.4 3.5l-1.9 1.7c2.1 4.4 5 7.3 9.4 9.4l1.7-1.9c1-1 2.4-1.2 3.5-.4l4.2 3c1.3.9 1.5 2.6.5 3.7l-1.5 1.7c-1.3 1.5-3.4 2.2-5.3 1.6-13.3-4-18.5-9.2-22.5-22.5-.6-1.9.1-4 1.6-5.3Z"/></svg>
+      </div>
+    </header>
+
+    <section class="conversation">
+      <div class="date-stamp" data-stamp></div>
+      <div class="thread" data-thread></div>
+    </section>
+
+    <footer class="composer" aria-hidden="true">
+      <div class="plus">+</div>
+      <div class="input-shell">
+        <span class="placeholder" data-draft></span><span class="cursor"></span>
+        <div class="send" data-send aria-hidden="true">
+          <svg viewBox="0 0 28 28"><path d="M14 21V7m0 0-6 6m6-6 6 6" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="mic">
+          <svg viewBox="0 0 28 36"><path d="M14 1c3 0 5 2 5 5v10c0 3-2 5-5 5s-5-2-5-5V6c0-3 2-5 5-5Zm-9 14c0 8 4 13 9 13s9-5 9-13" fill="none" stroke-width="3" stroke-linecap="round"/><path d="M14 28v7" fill="none" stroke-width="3" stroke-linecap="round"/></svg>
+        </div>
+      </div>
+    </footer>
+
+    <section class="keyboard" aria-hidden="true">
+      <div class="key-row row-one">
+        <span>q</span><span>w</span><span>e</span><span>r</span><span>t</span><span>y</span><span>u</span><span>i</span><span>o</span><span>p</span>
+      </div>
+      <div class="key-row row-two">
+        <span>a</span><span>s</span><span>d</span><span>f</span><span>g</span><span>h</span><span>j</span><span>k</span><span>l</span>
+      </div>
+      <div class="key-row row-three">
+        <span class="key-wide shift">⇧</span><span>z</span><span>x</span><span>c</span><span>v</span><span>b</span><span>n</span><span>m</span><span class="key-wide backspace">⌫</span>
+      </div>
+      <div class="key-row row-four">
+        <span class="key-mode">123</span><span class="key-emoji">☺</span><span class="key-space">space</span><span class="key-return">return</span>
+      </div>
+    </section>
+    <div class="home-indicator keyboard-home"></div>
+  </main>
+  <script src="./thread-data.js"></script>
+  <script src="./thread.js"></script>
+</body>
+</html>
